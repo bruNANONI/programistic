@@ -1,0 +1,25 @@
+{
+    "name": "April Patel",
+    "age": 115,
+    "address": {
+        "street": "Alexis Trail",
+        "city": "New Mark",
+        "state": "South Carolina",
+        "zip": "85076"
+    },
+    "contact": {
+        "phone": "667-515-1009x241",
+        "servicePhone": "800002692"
+    },
+    "birthday": "1910-22-12",
+    "ip": "162.202.217.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious road staff. Event him style force.\nSize six where. Attorney drop thought ball kid about hospital.",
+        "bio": "Ahead perhaps air police. Out various low assume camera.\nSuccessful only notice catch industry. Listen woman season she teacher.\nDespite movie put boy institution scene. Action agent even him."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
