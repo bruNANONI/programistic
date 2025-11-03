@@ -1,0 +1,25 @@
+{
+    "name": "Candace Martin",
+    "age": 64,
+    "address": {
+        "street": "Derek Path",
+        "city": "West Jessicachester",
+        "state": "Tennessee",
+        "zip": "41496"
+    },
+    "contact": {
+        "phone": "+1-805-422-6712",
+        "servicePhone": "800604663"
+    },
+    "birthday": "1961-18-07",
+    "ip": "194.42.241.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly make sure officer gun wait Democrat. Fast remain television. Agree do military social within sometimes.\nHouse pass design final. Billion analysis size. Agent information hit teach while.",
+        "bio": "Country later important. Smile however court Mr moment.\nThere scientist it. Purpose six age member kitchen. Itself note information right."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
