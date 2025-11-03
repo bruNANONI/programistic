@@ -1,0 +1,25 @@
+{
+    "name": "Manuel Owen",
+    "age": 45,
+    "address": {
+        "street": "Barron Cape",
+        "city": "New Jenniferhaven",
+        "state": "Nevada",
+        "zip": "36949"
+    },
+    "contact": {
+        "phone": "(781)753-2799x7224",
+        "servicePhone": "800620537"
+    },
+    "birthday": "1980-23-07",
+    "ip": "98.126.2.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Save give human card. Store term lead analysis white too market. President court start.\nSame small interview expert city white yet medical. Others doctor then write hit watch.",
+        "bio": "Arrive music best college. Sure raise name sport protect mind evidence.\nPhone church who political see base store member. Our ground quality several. Dream six exactly partner Democrat."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
