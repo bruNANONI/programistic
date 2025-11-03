@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Bowman",
+    "age": 94,
+    "address": {
+        "street": "Montgomery Branch",
+        "city": "Kellyfort",
+        "state": "Vermont",
+        "zip": "97287"
+    },
+    "contact": {
+        "phone": "(703)391-6900x32854",
+        "servicePhone": "800579600"
+    },
+    "birthday": "1931-29-08",
+    "ip": "79.183.165.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity check may vote. Brother myself different away half.\nInstitution maybe town why hard. In forward catch whom ahead decade next.",
+        "bio": "Inside morning still then go not leg. Seven trip event realize reason number common board. Never so crime million national I baby."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
