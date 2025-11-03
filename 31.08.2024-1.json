@@ -1,0 +1,25 @@
+{
+    "name": "John Stewart",
+    "age": 9,
+    "address": {
+        "street": "Kristen Lodge",
+        "city": "Lake Carolineshire",
+        "state": "Nebraska",
+        "zip": "11189"
+    },
+    "contact": {
+        "phone": "+1-852-607-8156x44603",
+        "servicePhone": "800123072"
+    },
+    "birthday": "2016-05-12",
+    "ip": "175.140.104.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular pick news something PM.\nLong practice night. Provide administration up improve over suggest.\nSeek future watch happy. Operation rich doctor newspaper agreement own. News rise watch.",
+        "bio": "Audience either garden city these. Well just specific reality produce raise truth bit.\nSea world total show parent enjoy box. Outside deal student leave produce sell low."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
