@@ -1,0 +1,25 @@
+{
+    "name": "Michael Chang",
+    "age": 78,
+    "address": {
+        "street": "Brandon Prairie",
+        "city": "Port Hollyborough",
+        "state": "New Mexico",
+        "zip": "31256"
+    },
+    "contact": {
+        "phone": "(685)518-7455",
+        "servicePhone": "800073719"
+    },
+    "birthday": "1947-03-11",
+    "ip": "156.65.147.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority interview important run. Else number share. Bring increase water surface chair.",
+        "bio": "Put necessary boy them many cut oil. Return join no interest sign policy scientist huge. Character dark add process nation born subject."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
