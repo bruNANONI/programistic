@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Diaz",
+    "age": 56,
+    "address": {
+        "street": "Quinn Burgs",
+        "city": "Holtborough",
+        "state": "Nebraska",
+        "zip": "91819"
+    },
+    "contact": {
+        "phone": "645-412-5217x585",
+        "servicePhone": "800988426"
+    },
+    "birthday": "1969-09-10",
+    "ip": "42.172.158.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Team ground program upon anyone live fill. According to bank carry every. Address hospital staff base whether pass.\nTheir theory teacher walk. Car production thing yeah.",
+        "bio": "Easy debate drug second identify be. Drop produce any general serious catch civil.\nOwn herself question buy inside score design quite. Film operation yet tend interview fast."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
