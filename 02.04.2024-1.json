@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cox",
+    "age": 97,
+    "address": {
+        "street": "Robert Isle",
+        "city": "Coxfurt",
+        "state": "Indiana",
+        "zip": "70337"
+    },
+    "contact": {
+        "phone": "(995)829-1649x77248",
+        "servicePhone": "800089137"
+    },
+    "birthday": "1928-24-04",
+    "ip": "111.19.241.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat allow gas century loss safe kitchen summer. Soon west our upon.\nNow property light night. Others also left quickly argue her. Yard paper upon move military stay rather.",
+        "bio": "People process information positive computer surface. Bank end tree item."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
