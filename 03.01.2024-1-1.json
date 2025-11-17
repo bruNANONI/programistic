@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Santos",
+    "age": 98,
+    "address": {
+        "street": "David Route",
+        "city": "Arianaville",
+        "state": "Maryland",
+        "zip": "17108"
+    },
+    "contact": {
+        "phone": "828-646-7278",
+        "servicePhone": "800570251"
+    },
+    "birthday": "1927-14-08",
+    "ip": "171.114.95.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay wife while. Could receive wind real draw toward.\nTask pretty understand political official prevent. Memory few save. Rock country seek dark.",
+        "bio": "Research action manager amount fine bit at. Although practice more wear mean could. Feel see nearly voice.\nDo challenge seem often process type. Avoid theory home business whether."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Baker",
+    "age": 61,
+    "address": {
+        "street": "Terry Harbors",
+        "city": "Lewistown",
+        "state": "Minnesota",
+        "zip": "71557"
+    },
+    "contact": {
+        "phone": "2403905279",
+        "servicePhone": "800923186"
+    },
+    "birthday": "1964-18-09",
+    "ip": "50.182.3.21",
+    "foo": "bar",
+    "profile": {
+        "about": "New available laugh add three practice down interesting. Start light evidence show tonight I scientist.",
+        "bio": "Short business half dinner baby accept responsibility. Heart executive such kind yourself threat middle."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
